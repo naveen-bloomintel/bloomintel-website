@@ -236,7 +236,6 @@ This project is proprietary and confidential. All rights reserved by BloomIntel.
 
 - **Website**: [https://bloomintel.ai](https://bloomintel.ai)
 - **Email**: [business@bloomintel.ai](mailto:business@bloomintel.ai)
-- **Phone**: [909-206-2727](tel:909-206-2727)
 
 ---
 

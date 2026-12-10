@@ -35,9 +35,6 @@ export function Footer() {
               <a href="mailto:business@bloomintelai.com" className="text-xs text-zinc-400 hover:text-teal-400 transition-colors duration-200">
                 business@bloomintelai.com
               </a>
-              <a href="tel:9092062727" className="text-xs text-zinc-400 hover:text-teal-400 transition-colors duration-200">
-                909-206-2727
-              </a>
               <span className="text-xs text-zinc-500">Ontario, CA</span>
             </div>
           </div>
